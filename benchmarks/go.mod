@@ -14,7 +14,7 @@ require (
 	go.opentelemetry.io/collector/pdata v1.70.0
 	golang.org/x/text v0.42.0
 	google.golang.org/protobuf v1.36.12
-	modernc.org/b/v2 v2.1.11
+	modernc.org/b/v2 v2.2.0
 )
 
 require (
