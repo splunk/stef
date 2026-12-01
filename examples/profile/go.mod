@@ -8,7 +8,7 @@ require (
 	github.com/klauspost/compress v1.20.3
 	github.com/splunk/stef/go/pkg v0.1.2
 	github.com/stretchr/testify v1.11.1
-	modernc.org/b/v2 v2.1.11
+	modernc.org/b/v2 v2.2.0
 )
 
 require (
